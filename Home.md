@@ -1,3 +1,3 @@
-![](file:///Users/christinathomas/Downloads/Dashboard%201.png)
+![](file:///Users/christinathomas/Downloads/Dashboard%
 
 Welcome to the Portfolio wiki!
