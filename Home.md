@@ -1,3 +1,1 @@
-![](file:///Users/christinathomas/Downloads/Dashboard%
-
-Welcome to the Portfolio wiki!
+![Dashboard 1](https://github.com/Cthomas3067/Portfolio/assets/144178514/77601c12-9c17-452a-9d44-0b63e733fe79)
